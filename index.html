@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Bogotá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 1. INPUTS DE IDIOMA (Deben ir aquí para que el CSS funcione) -->
+    <input type="radio" id="lang-es" name="idioma" checked>
+    <input type="radio" id="lang-en" name="idioma">
+
+    <!-- 2. SELECTOR VISUAL DE IDIOMA -->
+    <div class="selector-idioma">
+        <label for="lang-es">ES</label>
+        <label for="lang-en">EN</label>
+    </div>
+
+    <div class="bloque-maestro">
+        <h1 class="titulo-principal">
+            <span class="es">TURISMO BOGOTÁ</span>
+            <span class="en">BOGOTÁ TOURISM</span>
+        </h1>
+
+        <div class="fila-botones">
+            <!-- Radios de Control de Secciones -->
+            <input type="radio" id="check1" name="secciones" class="toggle">
+            <input type="radio" id="check2" name="secciones" class="toggle">
+            <input type="radio" id="check3" name="secciones" class="toggle">
+            <input type="radio" id="check4" name="secciones" class="toggle">
+
+            <!-- Botones Visuales -->
+            <label for="check1" class="boton">
+                <span class="es">Sección 1</span><span class="en">Section 1</span>
+            </label>
+            <label for="check2" class="boton">
+                <span class="es">Sección 2</span><span class="en">Section 2</span>
+            </label>
+            <label for="check3" class="boton">
+                <span class="es">Sección 3</span><span class="en">Section 3</span>
+            </label>
+            <label for="check4" class="boton">
+                <span class="es">Sección 4</span><span class="en">Section 4</span>
+            </label>
+
+            <!-- CONTENIDO SECCIÓN 1: Naturaleza -->
+            <div class="contenido cont1">
+                <h3 class="titulo-seccion">
+                    <span class="es">Naturaleza</span><span class="en">Nature</span>
+                </h3>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 1: Parques y espacios naturales</span>
+                    <span class="en">Subsection 1: Parks and natural spaces</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Jardín Botánico</span><span class="en">Botanical Garden</span></p>
+                        <img src=https://www.cassaluxury.com/wp-content/uploads/2022/10/Jardin-Botanico-de-Bogota-un-lugar-imperdible-para-visitar-3-1024x576-1.png alt="">
+                        <p class="descripcion">
+                            <span class="es">Es el centro de investigación y conservación de flora más importante de Colombia, ubicado en el occidente de Bogotá. Reúne miles de especies de diversos ecosistemas del país en un entorno de 20 hectáreas con lagos y senderos. Su mayor atractivo es el Tropicario, un conjunto de domos de cristal que recrean desde selvas hasta desiertos en un solo lugar.</span>
+                            <span class="en">It is the most important flora research and conservation center in Colombia, located in the west of Bogotá. Spanning 20 hectares, it brings together thousands of species from various ecosystems across the country through its trails and lakes. Its main highlight is the Tropicario, a complex of glass domes that recreate different Colombian climates, from humid jungles to dry deserts, all in one place.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d71413.7122894962!2d-74.1895414715235!3d4.700588805321633!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9b0aae1c2f2b%3A0x364e374c2bd861a8!2sJard%C3%ADn%20Bot%C3%A1nico%20de%20Bogot%C3%A1%20Jos%C3%A9%20Celestino%20Mutis!5e0!3m2!1ses!2sco!4v1774103891243!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Simón Bolívar</span><span class="en">Simon Bolivar Park</span></p>
+                        <img src= https://bogota.gov.co/sites/default/files/field/image/simon-bolivar.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">Es el parque urbano más grande e importante de Bogotá y el principal "pulmón de la ciudad". Con más de 110 hectáreas de extensión, es un referente de sostenibilidad al ser el primer parque carbono neutro de Latinoamérica. Su diseño integra un lago central de 10 hectáreas para actividades náuticas, amplias zonas verdes para picnics y una extensa red de caminos para el deporte. Además, funciona como el escenario cultural más relevante del país, siendo la sede oficial de grandes eventos como el festival Rock al Parque.</span>
+                            <span class="en">It is the largest and most important urban park in Bogotá and the city's primary "green lung." Spanning over 110 hectares, it is a benchmark for sustainability as the first carbon-neutral park in Latin America. Its design features a 10-hectare central lake for nautical activities, vast green areas for picnics, and an extensive network of paths for sports. Additionally, it serves as the country's most significant cultural stage, being the official venue for major events like the Rock al Parque festival.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254478.0434238599!2d-74.3667231288925!3d4.731907661923258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f85921810393d%3A0x1d953f644042b03b!2sParque%20Metropolitano%20Sim%C3%B3n%20Bol%C3%ADvar!5e0!3m2!1ses!2sco!4v1774104215079!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Humedal Cordoba</span><span class="en">Cordoba wetland</span></p>
+                        <img src=https://cloudfront-us-east-1.images.arcpublishing.com/semana/RPF2VSDCNBCINEILXCPDNCDFBM.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">Es una reserva natural de 40 hectáreas en el norte de Bogotá, reconocida por tener la mejor calidad de agua y la mayor biodiversidad de la ciudad. Este ecosistema vital funciona como un conector entre los Cerros Orientales y el río Bogotá, albergando más de 150 especies de aves, entre nativas y migratorias. Su diseño incluye senderos elevados de madera y miradores que permiten la observación de fauna sin afectar el entorno, dividiéndose en tres sectores estratégicos que actúan como reguladores hídricos naturales para prevenir inundaciones en la localidad de Suba.</span>
+                            <span class="en">It is a 40-hectare nature reserve in northern Bogotá, renowned for having the highest water quality and greatest biodiversity in the city. This vital ecosystem serves as a connector between the Eastern Hills and the Bogotá River, sheltering more than 150 bird species, including both native and migratory birds. Its design features elevated wooden paths and viewpoints that allow for wildlife observation without disturbing the environment, divided into three strategic sectors that act as natural water regulators to prevent flooding in the Suba district.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src=https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15905.447674546063!2d-74.08293375252052!3d4.707037724287056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9ad15e2818d7%3A0xfdcda545a158b124!2sReserva%20Distrital%20de%20Humedal%20C%C3%B3rdoba!5e0!3m2!1ses!2sco!4v1774104522541!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 2: Cerros y rutas ecológicas</span>
+                    <span class="en">Subsection 2: Hills and ecological routes</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Cerro de Monserrate</span><span class="en">Monserrate Hill</span></p>
+                        <img src= https://radionacional-v3.s3.amazonaws.com/s3fs-public/styles/portadas_relaciona_4_3/public/node/article/field_image/MONSERRATE.jpg?h=efd05f9e&itok=TV3iPsvO alt="">
+                        <p class="descripcion">
+                            <span class="es">Es el símbolo de Bogotá, ubicado a 3.152 metros de altura. Es un mirador natural que ofrece la mejor vista de la ciudad y alberga el Santuario del Señor Caído, un importante sitio de peregrinación. Combina naturaleza, fe y gastronomía, y se puede subir a pie, en teleférico o en funicular.</span>
+                            <span class="en">Monserrate Hill is Bogotá's most iconic landmark, sitting at 3,152 meters (10,341 ft) above sea level. It is a natural viewpoint offering the city's best panoramic vistas and home to the Sanctuary of the Fallen Lord, a major pilgrimage site. Accessible by foot, cable car, or funicular, it perfectly blends nature, faith, and local gastronomy.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31815.479457708305!2d-74.0761251451095!3d4.605672453609117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99bfd2a459a9%3A0x352a5134b65e607b!2sMonserrate!5e0!3m2!1ses!2sco!4v1774106427970!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Quebrada la Vieja</span><span class="en">La Vieja Creek</span></p>
+                        <img src= https://caminatasecologicasbogota.com/wp-content/uploads/2022/12/cropped-caminatas-ecologicas-bogota-senderismo-colombia-scaled-1-scaled.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">Es un sendero ecológico y oasis natural en los Cerros Orientales de Bogotá (Calle 71 con Circunvalar). Este recorrido de bosque andino destaca por sus arroyos de agua cristalina, bosques de pinos y diversos niveles de dificultad, alcanzando los 3.300 metros en puntos como el Alto de la Cruz o Piedra Ballena. Es el lugar favorito de los bogotanos para el senderismo urbano, ofreciendo vistas espectaculares de la ciudad, aunque requiere inscripción previa obligatoria en la página del Acueducto para ingresar.
+                            </span>
+                            <span class="en">It is an ecological trail and natural oasis in Bogotá's Eastern Hills (71st St. & Circunvalar). This Andean forest route features crystal-clear streams, pine forests, and various difficulty levels, reaching 3,300 meters at spots like Alto de la Cruz or Piedra Ballena. It is a top local hiking destination with stunning city views, though it requires mandatory pre-registration on the Water Company’s website for access.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.685156440803!2d-74.05113222502096!3d4.650128495324705!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a6bec33298f%3A0xa66aee52715b338e!2sQuebrada%20La%20Vieja!5e0!3m2!1ses!2sco!4v1774106601686!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Parque Ecologico entre Nubes</span><span class="en">Ecological park among the clouds</span></p>
+                        <img src=https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/a7/11/ed/parque-entre-nubes.jpg?w=1200&h=-1&s=1 alt="">
+                        <p class="descripcion">
+                            <span class="es">Este parque de montaña es el área protegida más extensa del suroriente de Bogotá, con más de 620 hectáreas que abarcan las localidades de San Cristóbal, Usme y Rafael Uribe Uribe. Su nombre proviene de la densa neblina que cubre sus tres cerros (Guacamayas, Juan Rey y Cuchilla del Gavilán), protegiendo ecosistemas de bosque alto andino y subpáramo vitales para la regulación de 17 quebradas. A una altitud de 3.100 metros, alberga cientos de especies de flora y fauna, y ofrece siete miradores naturales con una vista panorámica de 360 grados de la capital.</span>
+                            <span class="en">This mountain ecological park is the largest protected area in southeastern Bogotá, covering over 620 hectares across the San Cristóbal, Usme, and Rafael Uribe Uribe districts. Named after the thick mist that blankets its three peaks (Guacamayas, Juan Rey, and Cuchilla del Gavilán), it protects high Andean forest and sub-páramo ecosystems vital for regulating 17 streams. At an altitude of 3,100 meters, it is home to hundreds of plant and animal species and features seven natural viewpoints offering a 360-degree panoramic view of the capital.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src=https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15909.359692031503!2d-74.10880085253777!3d4.532666127067931!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3fa2726335a107%3A0x3eec9a8bf33d82f0!2sParque%20Ecol%C3%B3gico%20Entre%20Nubes!5e0!3m2!1ses!2sco!4v1774106797619!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTENIDO SECCIÓN 2: Gastronomía -->
+            <div class="contenido cont2">
+                <h3 class="titulo-seccion">
+                    <span class="es">Gastronomía</span><span class="en">Gastronomy</span>
+                </h3>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 1: Platos Típicos</span>
+                    <span class="en">Subsection 1: Typical Dishes</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Ajiaco Santafereño</span><span class="en">Ajiaco Santafereño</span></p>
+                        <img src= https://i0.wp.com/www.pasionthermomix.co/wp-content/uploads/2019/03/ajiaco.jpg?fit=1280%2C800&ssl=1 alt="">
+                        <p class="descripcion">
+                            <span class="es">El Ajiaco Santafereño es el plato bandera de Bogotá, una sopa espesa y reconfortante que simboliza la tradición culinaria de la capital. Se caracteriza por el uso de tres tipos de papas (sabanera, pastusa y criolla), las cuales se deshacen para dar la textura cremosa típica, y las guascas, una hierba silvestre que le otorga su aroma y sabor único e inconfundible. Este plato suele incluir pollo desmechado, mazorca tierna y se sirve tradicionalmente en cazuelas de barro, acompañado de crema de leche, alcaparras y una tajada de aguacate.</span>
+                            <span class="en">Ajiaco Santafereño is Bogotá's signature dish, a thick and comforting soup that symbolizes the capital's culinary tradition. It is characterized by the use of three types of potatoes (sabanera, pastusa, and criolla), which melt to create its typical creamy texture, and guascas, a wild herb that provides its unique and unmistakable aroma. This dish usually includes shredded chicken, tender corn on the cob, and is traditionally served in clay bowls, accompanied by heavy cream, capers, and a slice of avocado.</span>
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Tamal Bogotano</span><span class="en">Bogota tamale</span></p>
+                        <img src= https://cloudfront-us-east-1.images.arcpublishing.com/infobae/4YSKP2WS3FHXRORZ4JPMGQCVJA.jpeg alt="">
+                        <p class="descripcion">
+                            <span class="es">El Tamal Bogotano o santafereño es un pilar de la gastronomía capitalina, tradicionalmente disfrutado en desayunos familiares. Se distingue por su masa de maíz amarillo suave y húmeda, envuelta en hojas de plátano que le aportan un aroma ahumado único tras una cocción al vapor de varias horas. Su relleno es generoso y variado, incluyendo presas de pollo y cerdo, trozos de tocino, rodajas de zanahoria, arvejas verdes y, en ocasiones, garbanzos, todo sazonado con un guiso criollo. Se sirve típicamente con chocolate caliente y pan francés o almojábana. </span>
+                            <span class="en">The Bogotano Tamal (or santafereño) is a cornerstone of the capital's cuisine, traditionally enjoyed during family breakfasts. It stands out for its soft and moist yellow corn dough, wrapped in plantain leaves that provide a unique smoky aroma after several hours of steaming. Its filling is hearty and diverse, including chicken and pork, bacon chunks, carrot slices, green peas, and sometimes chickpeas, all seasoned with a traditional creole sauce. It is typically served with hot chocolate and French bread or an almojábana.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Chocolate con queso</span><span class="en">Chocolate with cheese</span></p>
+                        <img src= https://cloudfront-us-east-1.images.arcpublishing.com/eluniversal/OAKRHRGALFB7BKCRJ2JW5AFNY4.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">El chocolate con queso es una de las combinaciones más curiosas y tradicionales de Bogotá, servida casi siempre a la hora del desayuno o en las "onces". Se caracteriza por ser un chocolate negro espumoso, preparado en leche y batido con molinillo, que se sirve muy caliente para que, al introducir trozos de queso de pasta hilada (como el campesino o el doble crema), este se derrita parcialmente. Esta mezcla de lo dulce del cacao con lo salado del queso crea una textura suave y elástica que es el corazón de la cultura santafereña, acompañándose usualmente de pan francés, almojábana o pan de yuca.</span>
+                            <span class="en">Chocolate con queso is one of Bogotá's most curious and traditional combinations, typically served at breakfast or during afternoon "onces" (tea time). It features a frothy dark chocolate, prepared with milk and whisked with a wooden molinillo, served steaming hot so that chunks of soft, mild cheese (like queso campesino or doble crema) partially melt when dropped into the cup. This blend of sweet cocoa and salty cheese creates a smooth, stretchy texture that lies at the heart of Bogotá’s culture, usually accompanied by French bread, almojábana, or pan de yuca.</span>
+                        </p>
+                    </div>
+                </div>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 2: Restaurantes típicos</span>
+                    <span class="en">Subsection 2: Traditional restaurants</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">La Puerta Falsa</span><span class="en">The False Door</span></p>
+                        <img src= https://www.kienyke.com/sites/default/files/styles/amp_1200x675_16_9/public/2022-10/Puerta%20Falsa%20%281%29%20%281%29.png?itok=qk1h7K0P alt="">
+                        <p class="descripcion">
+                            <span class="es">Ubicado en una casa colonial de más de 400 años en La Candelaria, La Puerta Falsa es el restaurante más antiguo de Colombia, fundado el 16 de julio de 1816. Este pequeño y rústico local, atendido por la octava generación de la familia Sabogal, es famoso por su ambiente tradicional de techos de madera y por platos icónicos como el tamal bogotano, el ajiaco santafereño y su célebre chocolate completo con queso y almojábana. Su nombre proviene de las puertas laterales de la Catedral Primada, y en su vitrina aún se exhiben dulces típicos como el "Matrimonio" (arequipe con mora) y brevas, manteniendo vivas las recetas originales sin aditivos.</span>
+                            <span class="en">Located in a 400-year-old colonial house in La Candelaria, La Puerta Falsa is Colombia's oldest restaurant, founded on July 16, 1816. This small, rustic spot, run by the eighth generation of the Sabogal family, is famous for its traditional atmosphere with wooden ceilings and iconic dishes such as Bogotano tamales, ajiaco stew, and its celebrated complete hot chocolate with cheese and almojábana. Its name originates from the side doors of the Primary Cathedral, and its display window still features traditional sweets like "Matrimonio" (caramel with blackberry) and figs, keeping original additive-free recipes alive.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9777227494183!2d-74.079319911145!3d4.598013400000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a7c7c3b7c9%3A0x6dc04a7bb9509e61!2sLa%20Puerta%20Falsa!5e0!3m2!1ses!2sco!4v1774107685776!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Andrés Carne de Res</span><span class="en">Andrés Carne de Res</span></p>
+                        <img src= https://media-cdn.tripadvisor.com/media/attractions-splice-spp-674x446/09/34/13/c7.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">Es un restaurante atípico y emblemático fundado en 1982 por Andrés Jaramillo en Chía (Cundinamarca), que ha evolucionado hasta convertirse en un ícono de la cultura y la fiesta colombiana. Se distingue por su decoración ecléctica y maximalista, llena de objetos reciclados, iconografía religiosa y arte popular que tapizan cada rincón de sus sedes, como la famosa Andrés D.C. en Bogotá. Su propuesta gastronómica se basa en una carta extensa con cientos de opciones que resaltan la parrilla y los platos típicos (como el lomo al trapo, chicharrón y patacones), enmarcada en un ambiente festivo donde abundan la música en vivo, personajes disfrazados que interactúan con los comensales y una rumba legendaria que atrae a miles de visitantes cada semana. 
+                            </span>
+                            <span class="en">Founded in 1982 as a roadside grill in Chía, Andrés Carne de Res has become Colombia's most iconic and atypical restaurant. It is renowned for its eclectic and maximalist decor, where every inch of walls and ceilings is covered with recycled objects, religious icons, and folk art, creating a unique "magical realism" atmosphere. The dining experience features an extensive menu focusing on grilled meats and traditional Colombian dishes like lomo al trapo, set within a vibrant party setting with live music, costumed performers, and a legendary nightlife that makes it a must-visit destination for both locals and tourists.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254474.5983293658!2d-74.43113152975279!3d4.741269097462321!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9b3cfd2470b1%3A0xc2539da6c96e7110!2zQW5kcsOpcyBELkMuIEJvZ290w6E!5e0!3m2!1ses!2sco!4v1774107827805!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es"> Restaurante el cielo</span><span class="en">Heaven Restaurant</span></p>
+                        <img src=https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2f/fa/ef/01/elcielo-restaurant-bogota.jpg?w=900&h=500&s=1 alt="">
+                        <p class="descripcion">
+                            <span class="es">El restaurante El Cielo, del reconocido chef Juan Manuel Barrientos, es un referente de la cocina moderna y creativa en Bogotá (zona G). Su característica principal es la cocina neurocientífica y sensorial, donde el objetivo es despertar emociones a través de técnicas de vanguardia y productos colombianos. El restaurante ofrece un menú de pasos o "momentos" que incluye experiencias interactivas icónicas como la chocolaterapia (lavarse las manos con chocolate líquido) y el uso de nitrógeno líquido para transformar texturas. Con una decoración elegante y orgánica, El Cielo ha llevado la gastronomía local a un nivel internacional, siendo parte de una cadena que ostenta estrellas Michelin en sus sedes de Estados Unidos.</span>
+                            <span class="en">El Cielo restaurant, by renowned chef Juan Manuel Barrientos, is a benchmark for modern and creative cuisine in Bogotá (Zona G). Its main characteristic is its neuroscientific and sensory approach, aiming to evoke emotions through avant-garde techniques and Colombian ingredients. The restaurant offers a tasting menu or "moments" featuring iconic interactive experiences like chocolatherapy (washing your hands with liquid chocolate) and the use of liquid nitrogen to transform textures. With an elegant and organic decor, El Cielo has elevated local gastronomy to an international level, being part of a chain that holds Michelin stars in its U.S. locations.
+                        </span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src=https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.6776797193047!2d-74.05722482502097!3d4.651452695323373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9a421c3d3e59%3A0x2dae4b5e7628203b!2sElcielo%20Restaurant%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1774107969308!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTENIDO SECCIÓN 3: Cultura -->
+            <div class="contenido cont3">
+                <h3 class="titulo-seccion">
+                    <span class="es">Cultura</span><span class="en">Culture</span>
+                </h3>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 1: Museos</span>
+                    <span class="en">Subsection 1: Museums</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Museo del oro</span><span class="en">Gold Museum</span></p>
+                        <img src= https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZBkqsF10kwMj67HXEUDpjE8CYoUXq_1pBNw&s alt="">
+                        <p class="descripcion">
+                            <span class="es">El Museo del Oro del Banco de la República es el centro cultural más emblemático de Bogotá y alberga la colección de orfebrería prehispánica más grande del mundo, con más de 34.000 piezas de oro y 20.000 objetos en otros materiales. Ubicado frente al Parque de Santander, se caracteriza por sus salas temáticas que narran la cosmología, el simbolismo y las técnicas metalúrgicas de culturas indígenas como la Muisca, Quimbaya y Tayrona. Su mayor atractivo es la Balsa Muisca, una pieza única que representa la ceremonia de El Dorado, y su icónica Sala de la Ofrenda, una experiencia inmersiva de luces y sonidos que recrea los rituales sagrados en las lagunas andinas.</span>
+                            <span class="en">The Gold Museum (Museo del Oro) of the Bank of the Republic is Bogotá's most iconic cultural landmark, housing the world’s largest collection of pre-Hispanic goldwork, with over 34,000 gold pieces and 20,000 objects in other materials. Located across from Santander Park, it is characterized by its thematic galleries narrating the cosmology, symbolism, and metallurgical techniques of indigenous cultures like the Muisca, Quimbaya, and Tayrona. Its main highlight is the Muisca Raft, a unique piece representing the El Dorado ceremony, and its iconic Offering Room, an immersive light and sound experience that recreates sacred rituals in Andean lagoons.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9559460113987!2d-74.07461602502126!3d4.601912795372756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a6c60f7ccd%3A0xc18fcd6091a051ed!2sMuseo%20del%20Oro!5e0!3m2!1ses!2sco!4v1774108147723!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Museo Botero</span><span class="en">Botero Museum</span></p>
+                        <img src= https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1a/ce/e9/ae/caption.jpg?w=1200&h=-1&s=1 alt="">
+                        <p class="descripcion">
+                            <span class="es">Ubicado en una imponente casona colonial con hermosos patios centrales en el barrio La Candelaria, el Museo Botero alberga una de las colecciones de arte más importantes de Latinoamérica. Se caracteriza por su acceso siempre gratuito, cumpliendo el deseo del maestro Fernando Botero, quien donó 123 obras propias que exhiben su estilo de volúmenes exaltados conocido como "boterismo". La colección se complementa con 85 obras internacionales de genios como Picasso, Dalí y Monet, convirtiéndolo en un espacio único donde esculturas monumentales, como su famosa mano de bronce, conviven con pinturas universales en un entorno de arquitectura histórica restaurada. 
+                            </span>
+                            <span class="en">Housed in a stunning colonial mansion with serene central courtyards in the La Candelaria district, the Botero Museum holds one of Latin America's most significant art collections. It is defined by its always-free access, honoring the wish of Master Fernando Botero, who donated 123 of his own works showcasing his signature voluminous style known as "Boterismo." The collection is enriched by 85 international masterpieces by icons such as Picasso, Dalí, and Monet, creating a unique space where monumental sculptures, like his famous bronze hand, coexist with world-class paintings within a beautifully restored historical setting.
+                            </span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9850646619443!2d-74.07592522502131!3d4.596697995377956!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a89d8291ad%3A0x2f9edf224143e1ac!2sMuseo%20Botero!5e0!3m2!1ses!2sco!4v1774108236807!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Museo Nacional de Colombia</span><span class="en">National Museum of Colombia</span></p>
+                        <img src=https://visitcentrointernacional.co/wp-content/uploads/2024/12/3.-MUSEO-NACIONAL-DE-COLOMBIA-min-scaled.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">El Museo Nacional de Colombia, fundado el 28 de julio de 1823, es el más antiguo del país y uno de los más longevos de América. Se caracteriza por su sede única: el Panóptico, una antigua e imponente penitenciaría diseñada en el siglo XIX por Thomas Reed que funcionó como cárcel hasta 1946. Sus muros de piedra y ladrillo albergan hoy más de 20.000 piezas que narran la historia nacional a través de cuatro colecciones: arte, historia, arqueología y etnografía. Con 17 salas de exposición permanente, el museo ofrece un recorrido desde los primeros pobladores hasta el arte moderno, destacando objetos icónicos de la Independencia y obras de grandes maestros como Fernando Botero y Alejandro Obregón</span>
+                            <span class="en">The National Museum of Colombia, founded on July 28, 1823, is the oldest in the country and one of the oldest in the Americas. It is characterized by its unique home: the Panopticon, a former imposing penitentiary designed in the 19th century by Thomas Reed that served as a prison until 1946. Its stone and brick walls now house over 20,000 pieces narrating national history through four collections: art, history, archaeology, and ethnography. With 17 permanent exhibition halls, the museum offers a journey from the first settlers to modern art, highlighting iconic Independence-era objects and works by masters such as Fernando Botero and Alejandro Obregón. 
+                        </span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src=https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.8793133060008!2d-74.07118212502122!3d4.615608695359092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f998484277acf%3A0x3bab23efae829923!2sMuseo%20Nacional%20de%20Colombia!5e0!3m2!1ses!2sco!4v1774108368165!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 2: Lugares históricos</span>
+                    <span class="en">Subsection 2: Historical places</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">La Candelaria</span><span class="en">Candlemas</span></p>
+                        <img src= https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS61mxRM9wrlttbn-7KsZSP5RHssahwpmVIaQ&s alt="">
+                        <p class="descripcion">
+                            <span class="es">La Candelaria es el corazón histórico y cultural de Bogotá, caracterizado por su conservada arquitectura colonial de casas con tejados de barro y balcones de madera que bordean empinadas calles empedradas. Fundada en 1538, esta localidad concentra el poder político y religioso del país en la Plaza de Bolívar, rodeada por la Catedral Primada y el Capitolio Nacional. Es un epicentro bohemio que alberga los museos más importantes, como el del Oro y Botero, además de una vibrante oferta de arte urbano (graffiti), teatros y bibliotecas, manteniendo viva la memoria de la ciudad entre sus fachadas coloridas y antiguos zaguanes.
+                            </span>
+                            <span class="en">La Candelaria is the historical and cultural heart of Bogotá, characterized by its preserved colonial architecture with clay-tiled roofs and wooden balconies lining steep, cobblestone streets. Founded in 1538, this district concentrates the country's political and religious power at Bolívar Square, surrounded by the Primary Cathedral and the National Capitol. It is a bohemian epicenter home to the city's most important museums, such as the Gold and Botero museums, along with a vibrant street art (graffiti) scene, theaters, and libraries, keeping the city's memory alive within its colorful facades and ancient entryways.</span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31815.893878869938!2d-74.09163369511319!3d4.596398704200779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a844cf79cb%3A0xa58d1864daa71331!2sLa%20Candelaria%2C%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1774108552560!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Plaza de Bolívar</span><span class="en">Bolívar Square</span></p>
+                        <img src= https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/61/9f/91/photo0jpg.jpg?w=900&h=-1&s=1 alt="">
+                        <p class="descripcion">
+                            <span class="es">La Plaza de Bolívar es el centro neurálgico, civil y político de Colombia, ubicada en el corazón del barrio La Candelaria en Bogotá. Se caracteriza por su diseño abierto y empedrado, siendo el escenario histórico de las principales manifestaciones sociales y actos de Estado desde la fundación de la ciudad. A su alrededor se concentran los cuatro poderes del país: el Palacio de Justicia, el Capitolio Nacional (Congreso), el Palacio Liévano (Alcaldía) y la Catedral Primada, además de estar presidida por la primera estatua de bronce de Simón Bolívar, fundada en 1846. 
+                            </span>
+                            <span class="en">Bolívar Square (Plaza de Bolívar) is the political and civic heart of Colombia, located in the center of the La Candelaria district in Bogotá. It is characterized by its open, cobblestone design, serving as the historic stage for major social protests and State ceremonies since the city's foundation. It is surrounded by the four branches of power: the Palace of Justice, the National Capitol (Congress), the Liévano Palace (Mayor’s Office), and the Primary Cathedral, all centered around the first bronze statue of Simón Bolívar, erected in 1846.
+                            </span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src= https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.976738041693!2d-74.07862792502128!3d4.598189795376481!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a7eccfe58f%3A0x99cb72b35351476!2sPlaza%20de%20Bol%C3%ADvar!5e0!3m2!1ses!2sco!4v1774108628064!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Teatro Colón</span><span class="en">Colón Theatre</span></p>
+                        <img src= https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/3c/aa/40/photo1jpg.jpg?w=700&h=400&s=1 alt="">
+                        <p class="descripcion">
+                            <span class="es">El Teatro de Cristóbal Colón, inaugurado en 1892, es el teatro nacional de Colombia y una joya de la arquitectura neoclásica en el centro de Bogotá. Se caracteriza por su diseño "a la italiana" en forma de herradura, destacando su imponente fachada de piedra y su lujoso interior decorado con frescos, pan de oro y una lámpara central de cristal de 630 kilos. Con capacidad para unos 900 espectadores, es famoso por su acústica perfecta y por albergar el Telón de Boca, una obra de arte del pintor Annibale Gatti que retrata personajes de la ópera clásica, consolidándose como el principal escenario para las artes escénicas y la música sinfónica en el país.</span>
+                            <span class="en">The Christopher Columbus Theater (Teatro Colón), inaugurated in 1892, is Colombia's national theater and a neoclassical architectural gem in downtown Bogotá. It is characterized by its horseshoe-shaped "Italian-style" design, featuring an imposing stone facade and a lavish interior decorated with frescoes, gold leaf, and a massive 630-kilogram crystal chandelier. With a capacity for about 900 spectators, it is renowned for its perfect acoustics and for housing the Main Curtain (Telón de Boca), a masterpiece by painter Annibale Gatti depicting classical opera characters, making it the country's premier stage for performing arts and symphonic music. 
+                        </span>
+                        </p>
+                        <!-- MAPA GOOGLE MAPS -->
+                        <iframe class="mapa" src=https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9852398949893!2d-74.07699502502133!3d4.596666595377998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99a87c70eb87%3A0x710cb31e6067acf0!2zVGVhdHJvIENvbMOzbiBCb2dvdMOh!5e0!3m2!1ses!2sco!4v1774108734569!5m2!1ses!2sco allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CONTENIDO SECCIÓN 4: Festivales -->
+            <div class="contenido cont4">
+                <h3 class="titulo-seccion">
+                    <span class="es">Festivales</span><span class="en">Festivals</span>
+                </h3>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 1: Eventos</span>
+                    <span class="en">Subsection 1: Events</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Rock al Parque</span><span class="en">Rock al Parque</span></p>
+                        <img src= https://biblored.gov.co/sites/default/files/2024-11/image%20-%202024-11-08T101114.994.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">Rock al Parque es el festival de rock gratuito más grande de Latinoamérica y uno de los más importantes del mundo, celebrado anualmente en el Parque Metropolitano Simón Bolívar de Bogotá. Se caracteriza por su diversidad sonora, reuniendo en tres escenarios a bandas de metal, punk, ska, reggae y rock alternativo, tanto de la escena local emergente como de grandes leyendas internacionales. Desde su creación en 1994, se ha consolidado como un símbolo de convivencia y cultura ciudadana, atrayendo a cientos de miles de personas que disfrutan de una producción técnica de alto nivel, zonas de emprendimiento y una atmósfera de libertad que define la identidad de la capital.</span>
+                            <span class="en">Rock al Parque is the largest free rock festival in Latin America and one of the most significant worldwide, held annually at Simón Bolívar Metropolitan Park in Bogotá. It is characterized by its sonic diversity, bringing together metal, punk, ska, reggae, and alternative rock bands—from emerging local talent to international legends—across three main stages. Since its inception in 1994, it has become a symbol of coexistence and citizen culture, drawing hundreds of thousands of fans who enjoy top-tier technical production, creative markets, and an atmosphere of freedom that defines the city's identity.</span>
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Festival Iberoamericano de Teatro de Bogotá</span><span class="en">Ibero-American Theatre Festival of Bogotá</span></p>
+                        <img src= https://media.diariolasamericas.com/p/7b1713bfe8bbae3aa605e0ffdbfad56f/adjuntos/216/imagenes/000/506/0000506241/855x0/smart/la-edicion-del-proximo-ano-del-festival-iberoamericano-teatro-bogota-tendra-brasil-como-invitado-especial-cortesia.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">El Festival Iberoamericano de Teatro de Bogotá (FITB) es uno de los festivales de artes escénicas más grandes e importantes del mundo. Fue creado en 1988 por Fanny Mikey y Ramiro Osorio bajo el lema "Un acto de fe en Colombia". Se caracteriza por su carácter bienal y su capacidad de transformar a Bogotá en un escenario gigante, ofreciendo una mezcla diversa de teatro de sala, grandes espectáculos de teatro callejero gratuito, danza, circo y música. Entre sus rasgos distintivos destacan la "Ciudad Teatro" en Corferias, los desfiles inaugurales llenos de color y la participación de las compañías internacionales más prestigiosas, consolidándose como un espacio de convivencia y patrimonio cultural de la nación </span>
+                            <span class="en">The Ibero-American Theater Festival of Bogotá (FITB) is one of the world's largest and most significant performing arts festivals. Established in 1988 by Fanny Mikey and Ramiro Osorio as "An act of faith in Colombia," it is characterized by its biennial nature and its power to turn the city into a massive stage. It features a diverse mix of indoor plays, massive free street theater, dance, circus, and music. Key highlights include "Theater City" at Corferias, vibrant inaugural parades, and performances by top international companies, making it a symbol of coexistence and a National Cultural Heritage site.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Festival de Verano</span><span class="en">Summer Festival</span></p>
+                        <img src= https://bogota.gov.co/sites/default/files/2025-07/programacion-de-actividades-del-festival-de-verano-2025-de-bogota.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">El Festival de Verano es la celebración gratuita más grande de Bogotá, realizada anualmente en agosto para conmemorar el aniversario de la fundación de la ciudad (6 de agosto). Se caracteriza por transformar a la capital en un gran escenario recreativo y deportivo, centralizando sus actividades en el Parque Metropolitano Simón Bolívar. El festival ofrece más de 100 eventos que incluyen el tradicional festival de cometas, la ciclovía nocturna, conciertos masivos de géneros como vallenato y gospel, y competencias deportivas nacionales e internacionales. Desde su creación en 1997, se ha consolidado como un espacio de integración familiar y uso saludable del tiempo libre para todas las localidades.</span>
+                            <span class="en">The Summer Festival (Festival de Verano) is Bogotá's largest free annual celebration, held every August to commemorate the city's founding anniversary. It is characterized by transforming the capital into a massive recreational and sports hub, with Simón Bolívar Metropolitan Park serving as its main venue. The festival features over 100 events, including the traditional kite festival, night-time bike rides (ciclovía nocturna), massive concerts, and international sports competitions. Established in 1997, it has become a vital space for family integration and healthy leisure across all city districts.</span>
+                        </p>
+                    </div>
+                </div>
+                <h4 class="subtitulo-seccion">
+                    <span class="es">Subsección 2: Actividades y eventos locales</span>
+                    <span class="en">Subsection 2: Local activities and events</span>
+                </h4>
+                <div class="sub-items">
+                    <!-- Tarjeta Lugar 1 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Ciclovía de Bogotá</span><span class="en">Bogotá bike path</span></p>
+                        <img src= https://imagenes.elpais.com/resizer/v2/PFU73VTUZVDYHNRCGJZC6HWLYI.jpg?auth=1ca7f6d267dda19fe860dc4bd4d8714fd8201d0d077ac82a457f5cf114d8a9e8&width=1200&height=675&smart=true alt="">
+                        <p class="descripcion">
+                            <span class="es">La Ciclovía de Bogotá, creada oficialmente en 1976, es un referente mundial de recreación que transforma las avenidas principales en el parque lineal más largo del mundo cada domingo y festivo (de 7:00 a. m. a 2:00 p. m.). Se caracteriza por su extensa red de 138 kilómetros de vías exclusivas para ciclistas, peatones y patinadores, promoviendo la actividad física y la convivencia ciudadana. Este espacio, que atrae a más de un millón y medio de personas por jornada, destaca por su sostenibilidad al ser carbono neutro y por ofrecer servicios integrales como la Escuela de la Bici, puntos de hidratación y asistencia técnica, además de sus famosas versiones de Ciclovía Nocturna en agosto y diciembre.</span>
+                            <span class="en">Bogotá's Ciclovía, officially established in 1976, is a world-renowned recreational model that transforms main avenues into the world's longest linear park every Sunday and holiday (from 7:00 a.m. to 2:00 p.m.). It is characterized by an extensive network of 138 kilometers of exclusive routes for cyclists, pedestrians, and skaters, promoting physical activity and community well-being. Attracting over 1.5 million people per session, this space stands out for its sustainability as a carbon-neutral initiative and for offering integrated services like Bike Schools, hydration points, and mechanical aid, alongside its famous Night Ciclovía editions in August and December.</span>
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Lugar 2 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Mercados campesinos</span><span class="en">Farmers' markets</span></p>
+                        <img src= https://desarrolloeconomico.gov.co/wp-content/uploads/2023/05/Gran-mercado-campesino.jpg alt="">
+                        <p class="descripcion">
+                            <span class="es">Los Mercados Campesinos son una estrategia de la Alcaldía de Bogotá que conecta directamente a más de 2.000 familias productoras de la región central con los consumidores urbanos. Se caracterizan por eliminar intermediarios bajo el lema "quien lo siembra es quien lo vende", garantizando alimentos frescos como frutas, verduras y lácteos a precios justos. Estos mercados, que se instalan principalmente los fines de semana en parques y plazas de la ciudad, destacan por su modelo de circuitos cortos de comercialización, promoviendo la seguridad alimentaria, el apoyo al agro local y el reconocimiento de la cultura rural de Bogotá y sus alrededores.</span>
+                            <span class="en">Farmers Markets (Mercados Campesinos) are a Bogotá City Hall strategy that directly connects over 2,000 rural families from the central region with urban consumers. They are characterized by eliminating middlemen under the motto "the one who sows it is the one who sells it," ensuring fresh produce like fruits, vegetables, and dairy at fair prices. These markets, mainly held on weekends in parks and squares across the city, stand out for their short-circuit commercial model, promoting food security, support for local agriculture, and the recognition of the rural culture of Bogotá and its surrounding areas.
+                        </p>
+                    </div>
+
+                    <!-- Tarjeta Lugar 3 -->
+                    <div class="tarjeta">
+                        <p class="nombre-lugar"><span class="es">Alumbrados navideños</span><span class="en">Christmas lights</span></p>
+                        <img src= https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvfRXbaVk6-DcKOAba-6bdBuKW7GtyAVS7Cw&s alt="">
+                        <p class="descripcion">
+                            <span class="es">Los Alumbrados Navideños de Bogotá, conocidos como la "Ruta de la Navidad", transforman la ciudad en un espectáculo de luz y color durante diciembre y los primeros días de enero. Se caracterizan por el uso masivo de tecnología LED sostenible, que reduce el consumo energético mientras ilumina más de 35 puntos estratégicos, incluyendo parques, plazas y monumentos emblemáticos como la Plaza de Bolívar y el Cerro de Monserrate. El recorrido destaca por sus figuras gigantes en 3D, túneles de luz y el árbol de Navidad más alto de la ciudad (ubicado tradicionalmente en el Parque El Tunal o el Simón Bolívar), además de ofrecer espectáculos multimedia de video mapping y fuentes de agua que celebran la identidad y la biodiversidad</span>
+                            <span class="en">Bogotá's Christmas Lights, known as the "Ruta de la Navidad," transform the city into a dazzling spectacle of light and color throughout December and early January. They are characterized by the massive use of sustainable LED technology, which reduces energy consumption while illuminating over 35 strategic locations, including parks, squares, and iconic landmarks like Bolívar Square and Monserrate Hill. The route is famous for its giant 3D figures, light tunnels, and the city's tallest Christmas tree (traditionally located in El Tunal or Simón Bolívar Park), alongside multimedia video mapping shows and water fountains that celebrate Colombian identity and biodiversity. </span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div> 
+    </div>
+
+    <footer class="info-creador">
+        <p><strong><span class="es">Creador:</span><span class="en">Creator:</span></strong> Maged Alexandra Contreras Vidal</p>
+        <p><strong><span class="es">Carrera:</span><span class="en">Career:</span></strong> Ingenieria Multimedia</p>
+        <p><strong><span class="es">Curso:</span><span class="en">Course:</span></strong> 2026</p>
+    </footer>
+</body>
+</html>

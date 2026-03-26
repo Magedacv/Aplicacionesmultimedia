@@ -1,0 +1,220 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
+                      url(https://getwalls.io/wallpapers/320841/2020--06--bogota-4k-hd-pc.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#lang-es, #lang-en {
+    display: none !important;
+}
+
+/* 2. OCULTAR AMBOS IDIOMAS POR DEFECTO */
+.es, .en { 
+    display: none !important; 
+}
+
+/* 3. MOSTRAR ESPAÑOL CUANDO ESTÉ MARCADO */
+#lang-es:checked ~ .bloque-maestro .es,
+#lang-es:checked ~ .info-creador .es { 
+    display: inline-block !important; 
+}
+
+/* 4. MOSTRAR INGLÉS CUANDO ESTÉ MARCADO */
+#lang-en:checked ~ .bloque-maestro .en,
+#lang-en:checked ~ .info-creador .en { 
+    display: inline-block !important; 
+}
+
+/* 2. BLOQUE MAESTRO */
+.bloque-maestro {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; /* Inicio centrado */
+    width: 100%;
+    transition: all 0.6s ease;
+    padding: 40px 0;
+}
+
+/* Subida del menú al seleccionar */
+body:has(.toggle:checked) .bloque-maestro {
+    justify-content: flex-start;
+}
+
+/* 3. TÍTULO CON LÍNEA LARGA */
+.titulo-principal {
+    font-size: 3.5rem;
+    margin-bottom: 40px;
+    border-bottom: 2px solid white;
+    padding: 0 80px 15px 80px;
+    text-align: center;
+}
+
+/* 4. FILA DE BOTONES */
+.fila-botones {
+    display: flex;
+    flex-wrap: wrap; /* Permite que el contenido salte abajo */
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.toggle { display: none; }
+
+.boton {
+    font-size: 1.1rem;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: 1px solid white;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.boton:hover { background: white; color: black; }
+
+/* Estilo botón activo */
+#check1:checked ~ label[for="check1"],
+#check2:checked ~ label[for="check2"],
+#check3:checked ~ label[for="check3"],
+#check4:checked ~ label[for="check4"] {
+    background: #ffcc00;
+    color: black;
+    border-color: #ffcc00;
+}
+
+/* 5. CONTENIDO (Ocupa 100% para bajar de línea) */
+.contenido {
+    display: none;
+    width: 100%; 
+    margin-top: 50px;
+    text-align: center;
+    animation: fadeIn 0.6s ease;
+}
+
+/* Mostrar contenido */
+#check1:checked ~ .cont1, #check2:checked ~ .cont2, 
+#check3:checked ~ .cont3, #check4:checked ~ .cont4 { display: block; }
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.titulo-seccion { font-size: 3rem; color: #ffcc00; margin-bottom: 20px; text-transform: uppercase; }
+
+.subtitulo-seccion {
+    font-size: 1.6rem;
+    color: white;
+    margin: 30px 0 20px 0;
+    border-left: 5px solid #ffcc00;
+    display: inline-block;
+    padding-left: 15px;
+}
+
+/* 6. TARJETAS */
+.sub-items {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.tarjeta {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 20px;
+    border-radius: 20px;
+    width: 320px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    /* ESTO EVITA QUE EL CONTENIDO SE SALGA */
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mapa {
+    width: 100% !important; /* Obliga al mapa a usar el ancho de la tarjeta */
+    height: 150px;
+    border-radius: 10px;
+    border: 0;
+    margin-top: 15px;
+    box-sizing: border-box;
+}
+
+.tarjeta:hover { transform: translateY(-8px); border-color: #ffcc00; }
+
+.tarjeta img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+    background: #333;
+}
+
+.nombre-lugar { font-size: 1.3rem; font-weight: bold; }
+.descripcion { font-size: 0.95rem; color: #ddd; line-height: 1.4; }
+
+/* 7. FOOTER */
+.info-creador {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px 40px;
+    border-radius: 50px;
+    display: flex;
+    gap: 30px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(255,255,255,0.1);
+    margin: 20px 0;
+}
+
+/* --- ESTILO DEL SELECTOR DE IDIOMA --- */
+.selector-idioma {
+    position: fixed; /* Se queda quieto arriba a la izquierda */
+    top: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    padding: 8px 15px;
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    z-index: 1000; /* Siempre por encima de todo */
+    display: flex;
+    gap: 5px;
+}
+
+/* Escondemos el circulito feo del radio button */
+.selector-idioma input {
+    display: none;
+}
+
+/* Estilo de las etiquetas ES / EN */
+.selector-idioma label {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 0.8rem;
+    padding: 5px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+    color: white;
+}
+
+/* Cuando se selecciona un idioma, el fondo cambia a dorado */
+#lang-es:checked ~ .selector-idioma label[for="lang-es"],
+#lang-en:checked ~ .selector-idioma label[for="lang-en"] {
+    background: #ffcc00;
+    color: black;
+}
